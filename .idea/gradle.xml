@@ -8,10 +8,6 @@
         <option name="modules">
           <set>
             <option value="$PROJECT_DIR$" />
-            <option value="$PROJECT_DIR$/01.embeddings" />
-            <option value="$PROJECT_DIR$/02.langchain4j" />
-            <option value="$PROJECT_DIR$/03.spring-ai" />
-            <option value="$PROJECT_DIR$/10.spring-prompt" />
             <option value="$PROJECT_DIR$/11.spring-rag" />
           </set>
         </option>
